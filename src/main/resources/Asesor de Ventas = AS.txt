@@ -1,0 +1,41 @@
+Asesor de Ventas = AS 
+    Registra datos del paciente... 
+        AS presiona un boton, lo que hace es practicamente accionar a limbo... 
+
+Limbo esntra en accion lo que limbo ara es ir a buscar un optometrista que este libre o disponible
+para que lo asigne 
+
+    Limbo lo que va hacer es asignar al opto libre con todo los datos del paciente, y se le avisa
+    al optometrista que se le asigna, y luego ya entra todo lo demas de opto... 
+
+
+Optometrista = OP 
+ termina de hacer su examen, cuando termine de hacer su examen lo que va a hacer OP es practicamente precionar un boton 
+ Consulta finalizada y acciona limbo...
+
+        Limbo lo que va a hacer es practicamente seleccionar solo algunas cosas de la consulta... 
+        y va a mandar solo algunas cosas al AS, para que el pueda ver que es lo que el OP le receto y tenga solo 
+        un poco de contexto... 
+        Pero no modifica nada, solo es ver, si el opto receto o que hizo y asi... 
+
+
+        y AS cuando el OP termina el AS sigue con la atencion al paciente ya con lo anterior, 
+        AS ve lo que OP le recomienda al paciente AS solo termina de verlo y ya... 
+
+
+        Obviamente cuando limbo ya haya buscado un AS libre y lo haya asignado...
+
+        Lo que quiero es que limbo tenga ese control como "una linea de historial" como para asignar responsabilidades... 
+
+
+        Despues de eso AS termina la venta y lo manda a Limbo de nuevo, 
+        Limbo lo que hace es asignarselo a todos los tecnicos de taller. 
+
+
+        Tecnico de Taller: ve los asignados, ojo limbo como bien dije se los manda a todos, una ves que 
+        un tecnico de taller ya lo termina de seleccionar lo que va a pasar es practicamente a hacer o quitarlos de los demas
+
+        osea todos ven una orde, una vez que uno de todos seleccione la orden se quita automaticamente de todos los 
+        otros... 
+
+        Invoke-WebRequest http://localhost:8081/api/limbo/asesores-disponibles -UseBasicParsing

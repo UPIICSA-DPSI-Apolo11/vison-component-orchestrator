@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: ServicioLimbo
+  datasource:
+    url: jdbc:mysql://${DB_HOST:oversrox.duckdns.org}:${DB_PORT:3306}/${DB_NAME:SIGCAO}?useSSL=${DB_USE_SSL:false}&allowPublicKeyRetrieval=true&serverTimezone=${DB_TIMEZONE:UTC}
+    username: ${DB_USER:rox_test159}
+    password: ${MYSQL_PASSWORD:Rox_test159$}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+
+server:
+  port: 8085
+  servlet:
+    context-path: /api
+
+# URLs de otros microservicios
+services:
+  optometry:
+    url: http://localhost:8086/api
+    timeout: 5000
+  sales:
+    url: http://localhost:8081/api/limbo
+    timeout: 5000
+  workshop:
+    url: http://localhost:8082/api
+    timeout: 5000
+  login:
+    url: http://localhost:8090
+    timeout: 5000
